@@ -8,5 +8,5 @@
     "build": "python3 scripts/package.py",
     "check": "node scripts/validate.cjs"
   },
-  "license": "MIT"
+  "license": "UNLICENSED"
 }
